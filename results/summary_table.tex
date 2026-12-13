@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Results at $n=100,000$ (mean $\pm$ std over 5 runs)}
+\label{tab:results}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\hline
+Model & Train (s) & Infer (s) & Mem (MB) & E$_{train}$ (J) & E$_{infer}$ (J) & F1 \\
+\hline
+DecisionTree & 0.917 $\pm$ 0.011 & 0.004 $\pm$ 0.000 & 24.9 $\pm$ 0.0 & 77.15 $\pm$ 2.76 & 23.58 $\pm$ 0.17 & 0.803 $\pm$ 0.006 \\
+KNN & 0.005 $\pm$ 0.001 & 2.888 $\pm$ 0.026 & 3.9 $\pm$ 0.0 & 11.06 $\pm$ 11.52 & 125.05 $\pm$ 6.16 & 0.781 $\pm$ 0.008 \\
+LogisticRegression & 4.511 $\pm$ 0.158 & 0.002 $\pm$ 0.000 & 12.4 $\pm$ 0.0 & 217.08 $\pm$ 13.75 & 15.68 $\pm$ 14.06 & 0.534 $\pm$ 0.003 \\
+RandomForest & 10.673 $\pm$ 0.154 & 0.289 $\pm$ 0.008 & 28.0 $\pm$ 0.0 & 436.68 $\pm$ 10.42 & 41.64 $\pm$ 2.53 & 0.853 $\pm$ 0.010 \\
+\hline
+\end{tabular}}
+\end{table}

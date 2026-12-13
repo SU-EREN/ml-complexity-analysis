@@ -1,0 +1,15 @@
+{
+  "os": "Windows 11",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cpu_physical_cores": 14,
+  "cpu_logical_cores": 20,
+  "ram_total_gb": 15.7,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB",
+  "python": "3.14.3",
+  "scikit-learn": "1.10.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "codecarbon": "3.3.3",
+  "psutil": "7.2.2",
+  "threads_used": 1
+}
